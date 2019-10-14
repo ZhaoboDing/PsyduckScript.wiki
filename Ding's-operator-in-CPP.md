@@ -1,7 +1,4 @@
 ```cpp
-/**
-  *  Author: Zhaobo Ding (me@dingzhaobo.net)
-  */
 #ifndef PSYDUCKSCRIPT_OPERATOR_H
 #define PSYDUCKSCRIPT_OPERATOR_H
 
