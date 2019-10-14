@@ -1,4 +1,4 @@
-'''
+```cpp
 /**
   *  Author: Zhaobo Ding (me@dingzhaobo.net)
   */
@@ -96,4 +96,4 @@ public:
     }
 };
 #endif //PSYDUCKSCRIPT_OPERATOR_H
-'''
+```
